@@ -55,3 +55,18 @@ The project aims to improve resource utilization, monitor food rescue operations
 
 ## Author
 Abhishek Sapre
+
+
+## Dashboard Preview
+
+### Overview
+![Overview](Overview.png)
+
+### Donor Analysis
+![Donor Analysis](Donor_Analysis.png)
+
+### Waste Analysis
+![Waste Analysis](Waste_Analysis.png)
+
+### Distribution Analysis
+![Distribution Analysis](Distribution_Analysis.png)
